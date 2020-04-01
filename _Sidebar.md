@@ -1,1 +1,1 @@
-- [the landing site](https://ggim-exercise.github.io)
+[the landing page](https://ggim-exercise.github.io)
