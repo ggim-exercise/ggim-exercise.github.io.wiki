@@ -1,0 +1,19 @@
+# Context documents
+## UN-GGIM WG-Disasters documents
+- [Strategic Framework on Geospatial Information and Services for Disasters](https://ggim.un.org/documents/UN-GGIM_Strategic_Framework_Disasters_final.pdf) (PDF)
+
+## Other relevant UN-GGIM documents
+- [Integrated Geospatial Information Framework (IGIF)](https://ggim.un.org/IGIF/) (overview and links to the multi-part document under development)
+- [The Global Statistical Geospatial Framework (GSGF)](http://ggim.un.org/meetings/GGIM-committee/9th-Session/documents/The_GSGF.pdf) (PDF)
+
+# UN Economic and Social Commission for Asia and the Pacific (ESCAP)
+- [Asia-Pacific Plan of Action on Space Applications for Sustainable Development (2018-2030)](https://www.unescap.org/resources/asia-pacific-plan-action-space-applications-sustainable-development-2018-2030)
+- [Asia-Pacific Disaster Report](https://www.unescap.org/publication-series/asia-pacific-disaster-report)
+- [Geospatial tools to support the implementation of the Sustainable Development Goals in Asia and the Pacific: the drought riskscape and the Regional Drought Mechanism](https://www.unescap.org/resources/geospatial-tools-support-implementation-sustainable-development-goals-asia-and-pacific)
+- [Regional Committee of United Nations Global Geospatial Information Management for Asia and the Pacific (UN-GGIM-AP)](https://www.un-ggim-ap.org/)
+
+# UN Open GIS Initiative
+- [UN Open GIS Initiative](http://unopengis.org/)
+- [The United Nations Vector Tile Toolkit (UNVT)](https://unvt.github.io/) (project overview)
+- [UNVT Dashboard](https://unvt.github.io/) (a list of UNVT projects, under development)
+- vector tile academy (on early development stage) 
