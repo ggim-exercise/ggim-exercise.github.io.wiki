@@ -16,6 +16,7 @@ _by the alphabetical order of the [UN Member State names](https://www.un.org/en/
 ## Experts from international bodies, private sector, academia, and others
 - Alan Mills ([MapAction](https://mapaction.org/))
 - Keran Wang (UN ESCAP)
+- Khaled Mashfiq (UNITAR-UNOSAT)
 - Kuo-Yu Chuang (GeoThings)
 - Kyoung-Soo Eom (UN GIS)
 - Taro Ubukawa (UN GIS)
