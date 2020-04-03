@@ -11,8 +11,8 @@
 - [Asia-Pacific Disaster Report](https://www.unescap.org/publication-series/asia-pacific-disaster-report)
 - [Geospatial tools to support the implementation of the Sustainable Development Goals in Asia and the Pacific: the drought riskscape and the Regional Drought Mechanism](https://www.unescap.org/resources/geospatial-tools-support-implementation-sustainable-development-goals-asia-and-pacific)
 - [Regional Committee of United Nations Global Geospatial Information Management for Asia and the Pacific (UN-GGIM-AP)](https://www.un-ggim-ap.org/)
-- 🆕[Promoting regional cooperation in Asia and the Pacific to integrate geospatial information for disaster resilience](https://ggim-exercise.github.io/files/Session 2_Keran Wang_Promoting regional cooperation in A-P to integrate geospatial information.pdf)
-- 🆕[Geospatial Information Applications for Disaster Risk Reduction in Asia and the Pacific](https://ggim-exercise.github.io/files/Session 4_Verena Kausche_Geospatial Information Applications for DRR in Asia and the Pacific.pdf)
+- 🆕[Promoting regional cooperation in Asia and the Pacific to integrate geospatial information for disaster resilience](https://ggim-exercise.github.io/files/Session%202_Keran%20Wang_Promoting%20regional%20cooperation%20in%20A-P%20to%20integrate%20geospatial%20information.pdf)
+- 🆕[Geospatial Information Applications for Disaster Risk Reduction in Asia and the Pacific](https://ggim-exercise.github.io/files/Session%204_Verena%20Kausche_Geospatial%20Information%20Applications%20for%20DRR%20in%20Asia%20and%20the%20Pacific.pdf)
 
 # UN Open GIS Initiative
 - [UN Open GIS Initiative](http://unopengis.org/)
