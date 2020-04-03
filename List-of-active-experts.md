@@ -19,6 +19,7 @@ _by the alphabetical order of the [UN Member State names](https://www.un.org/en/
 - Khaled Mashfiq (UNITAR-UNOSAT)
 - Kuo-Yu Chuang (GeoThings)
 - Kyoung-Soo Eom (UN GIS)
+- Tae-Hyung Kim (UN ESCAP)
 - Taro Ubukawa (UN GIS)
 - Venus Chen (GeoThings)
 - Verena Kausche (UN ESCAP)
