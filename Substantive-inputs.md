@@ -7,7 +7,7 @@
 - [The Global Statistical Geospatial Framework (GSGF)](http://ggim.un.org/meetings/GGIM-committee/9th-Session/documents/The_GSGF.pdf) (PDF)
 
 # China
-- [Sichuan Emergency Surveying and Mapping Services System and Practice for Disasters](https://ggim-exercise.github.io/files/Sichuan Emergency Services System and Practice.pdf)
+- [Sichuan Emergency Surveying and Mapping Services System and Practice for Disasters](https://ggim-exercise.github.io/files/Sichuan%20Emergency%20Services%20System%20and%20Practice.pdf)
 
 # UN Economic and Social Commission for Asia and the Pacific (ESCAP)
 - [Asia-Pacific Plan of Action on Space Applications for Sustainable Development (2018-2030)](https://www.unescap.org/resources/asia-pacific-plan-action-space-applications-sustainable-development-2018-2030)
