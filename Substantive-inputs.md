@@ -26,7 +26,7 @@
 - 🆕[UNOSAT products for TC HAROLD-20](https://unitar.org/maps/countries/109)
 
 # MapAction
-- [A list of the missions](https://d.docs.live.net/maps.mapaction.org) which MapAction has responded to over the years
+- [A list of the missions (_confirming whether this link works with everyone_)](https://d.docs.live.net/maps.mapaction.org) which MapAction has responded to over the years
   - Demonstrates a near world wide coverage over 15 years
   - A wide range of responses, not just natural disasters (Tropical Cyclone, Flood, Volcano, Earthquake, Tsunami, Fire) but more complex emergencies (Conflict and Migration crises, Epidemiology, Munitions)
   - Range of maps supply humanitarian needs including orientation (especially for non-nationals), drivers for the emergency and affected area, damage assessment, needs assessment, logistics and aid delivery, organisational presence, cluster specific products
