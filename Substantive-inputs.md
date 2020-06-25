@@ -25,6 +25,23 @@
 - 🆕[UNOSAT RAPID MAPPING SERVICE](https://www.unitar.org/maps/unosat-rapid-mapping-service)
 - 🆕[UNOSAT products for TC HAROLD-20](https://unitar.org/maps/countries/109)
 
+# MapAction
+- [A list of the missions](https://d.docs.live.net/maps.mapaction.org) which MapAction has responded to over the years
+  - Demonstrates a near world wide coverage over 15 years
+  - A wide range of responses, not just natural disasters (Tropical Cyclone, Flood, Volcano, Earthquake, Tsunami, Fire) but more complex emergencies (Conflict and Migration crises, Epidemiology, Munitions)
+  - Range of maps supply humanitarian needs including orientation (especially for non-nationals), drivers for the emergency and affected area, damage assessment, needs assessment, logistics and aid delivery, organisational presence, cluster specific products
+- The [Example Product Catalogue](https://guides.mapaction.org/) shows all the types of maps, data and tools used by MapAction for the wide variety of requests during responses that we receive
+  - Core maps shows ones we would generally be producing for all responses
+  - Hazard maps – ones specific to a particular type of emergency
+  - Vulnerability and Access Maps – ones specifically highlighting the particular needs of humanitarian clusters to understand the vulnerability and access to those affected (e.g. for Health, Education, Shelter, Food Security and Nutrition, Water and Sanitation etc).
+  - Other Maps – more specific maps 
+- [Training (_confirming whether this link works with everyone_)](https://public.flourish.studio/visualisation/2637725/?fbclid=IwAR395lBZqhyAduauN_sDdL6Skb-STg3KCoII0ETWsDMhtASh3hlRH403pc4)
+As well as internal training for our volunteers to the same exacting standards, offering external training to partners in GPS/location finding, mobile assessment tools, simple mapping and more advanced data management and analysis for NGO, National Governments, Regional Agencies, UN agencies
+- [Preparedness](https://mapaction.org/about-us/preparedness/) by MapAction is putting the training of personnel into context with the wider need for better data sources, appropriate use of new technologies and more systematic thinking for protocols and procedures for information management throughout the disaster management cycle. 
+
+A key note on this would be the importance of data sharing through the UNGGIM initiatives to ensure the wide range of mapping for all kinds of disaster scenarios is needed
+
+
 # UN Open GIS Initiative
 - [UN Open GIS Initiative](http://unopengis.org/)
 - [The United Nations Vector Tile Toolkit (UNVT)](https://unvt.github.io/) (project overview)
