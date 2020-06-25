@@ -18,14 +18,14 @@
 - [Geospatial Information Applications for Disaster Risk Reduction in Asia and the Pacific](https://ggim-exercise.github.io/files/Session%204_Verena%20Kausche_Geospatial%20Information%20Applications%20for%20DRR%20in%20Asia%20and%20the%20Pacific.pdf)
 
 # UNITAR Operational Satellite Applications Programme (UNITAR-UNOSAT)
-- 🆕[UNOSAT Geospatial Catalogue to Support Humanitarian Operations](https://ggim-exercise.github.io/files/UNOSAT%20Geospatial%20Catalogue%20to%20Support%20Humanitarian%20Operations.pdf) (PDF)
-- 🆕[UNITAR Operational Satellite Applications Programme (UNOSAT)](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research)
-- 🆕[UNOSAT MAPPING](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research/our-portfolio/unosat-mapping)
-- 🆕[UNOSAT TRAINING](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research/our-portfolio/unosat-training-solutions)
-- 🆕[UNOSAT RAPID MAPPING SERVICE](https://www.unitar.org/maps/unosat-rapid-mapping-service)
-- 🆕[UNOSAT products for TC HAROLD-20](https://unitar.org/maps/countries/109)
+- [UNOSAT Geospatial Catalogue to Support Humanitarian Operations](https://ggim-exercise.github.io/files/UNOSAT%20Geospatial%20Catalogue%20to%20Support%20Humanitarian%20Operations.pdf) (PDF)
+- [UNITAR Operational Satellite Applications Programme (UNOSAT)](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research)
+- [UNOSAT MAPPING](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research/our-portfolio/unosat-mapping)
+- [UNOSAT TRAINING](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research/our-portfolio/unosat-training-solutions)
+- [UNOSAT RAPID MAPPING SERVICE](https://www.unitar.org/maps/unosat-rapid-mapping-service)
+- [UNOSAT products for TC HAROLD-20](https://unitar.org/maps/countries/109)
 
-# MapAction
+# 🆕MapAction
 - [A list of the missions (_confirming whether this link works with everyone_)](https://d.docs.live.net/maps.mapaction.org) which MapAction has responded to over the years
   - Demonstrates a near world wide coverage over 15 years
   - A wide range of responses, not just natural disasters (Tropical Cyclone, Flood, Volcano, Earthquake, Tsunami, Fire) but more complex emergencies (Conflict and Migration crises, Epidemiology, Munitions)
